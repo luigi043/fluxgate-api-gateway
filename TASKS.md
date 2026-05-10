@@ -25,12 +25,12 @@
 
 ## Demo UI
 
-- [ ] Build gateway overview cards.
-- [ ] Build route table.
-- [ ] Build API key/rate-limit panel.
-- [ ] Build latency/error metrics.
-- [ ] Build upstream health panel.
-- [ ] Build request log.
+- [x] Build gateway overview cards.
+- [x] Build route table.
+- [x] Build API key/rate-limit panel.
+- [x] Build latency/error metrics.
+- [x] Build upstream health panel.
+- [x] Build request log.
 
 ## Polish
 
