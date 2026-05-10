@@ -17,11 +17,11 @@
 
 ## Mock Gateway Data
 
-- [ ] Add route config data.
-- [ ] Add upstream service data.
-- [ ] Add API key and rate-limit data.
-- [ ] Add request analytics data.
-- [ ] Add helper functions for status and metrics.
+- [x] Add route config data.
+- [x] Add upstream service data.
+- [x] Add API key and rate-limit data.
+- [x] Add request analytics data.
+- [x] Add helper functions for status and metrics.
 
 ## Demo UI
 
