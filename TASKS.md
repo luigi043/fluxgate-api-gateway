@@ -34,6 +34,6 @@
 
 ## Polish
 
-- [ ] Add README setup instructions.
-- [ ] Run production build.
-- [ ] Verify clean Git status.
+- [x] Add README setup instructions.
+- [x] Run production build.
+- [x] Verify clean Git status.

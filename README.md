@@ -31,3 +31,42 @@ The first working demo should include:
 
 Build this slowly in small commits. Each commit should represent one clear step.
 
+## Run Locally
+
+```bash
+npm install
+npm run dev
+```
+
+## Build
+
+```bash
+npm run build
+```
+
+## Current Demo Features
+
+- Gateway overview cards.
+- Dynamic route configuration table.
+- API key rate-limit usage panel.
+- Upstream health panel.
+- Latency and error metrics.
+- Mock request log.
+
+## Architecture
+
+```text
+app/
+  layout.tsx              Root metadata and layout
+  page.tsx                FluxGate dashboard screen
+lib/
+  gateway-data.ts         Mock routes, keys, upstreams, logs, metrics helpers
+```
+
+## Later Integrations
+
+- Add Go reverse proxy core.
+- Add Redis token bucket rate limiting.
+- Add JWT/JWKS validation middleware.
+- Add PostgreSQL analytics pipeline.
+- Add Prometheus metrics and k6 load tests.
