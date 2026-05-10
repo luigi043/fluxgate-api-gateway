@@ -5,15 +5,15 @@
 - [x] Create project folder.
 - [x] Add starter README.
 - [x] Add local task list.
-- [ ] Initialize Git repository.
-- [ ] Create first commit.
+- [x] Initialize Git repository.
+- [x] Create first commit.
 
 ## App Setup
 
-- [ ] Scaffold Next.js TypeScript app.
-- [ ] Add Tailwind CSS.
-- [ ] Add base app layout.
-- [ ] Add build scripts.
+- [x] Scaffold Next.js TypeScript app.
+- [x] Add Tailwind CSS.
+- [x] Add base app layout.
+- [x] Add build scripts.
 
 ## Mock Gateway Data
 
@@ -37,4 +37,3 @@
 - [ ] Add README setup instructions.
 - [ ] Run production build.
 - [ ] Verify clean Git status.
-
